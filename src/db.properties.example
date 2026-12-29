@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/campus_trade?useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+db.user=root
+db.password=123456

@@ -1,0 +1,18 @@
+# 编译产物
+out/
+out_clean/
+test_out/
+test_clean/
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+
+# 本地数据库口令配置（请用 src/db.properties.example 复制生成）
+src/db.properties
+
+# 前端依赖与构建产物
+web/node_modules/
+web/dist/
